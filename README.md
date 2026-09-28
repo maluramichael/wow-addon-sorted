@@ -1,5 +1,10 @@
 # wow-addon-sorted
 
+<!-- links:start -->
+[![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-addon-sorted)
+[![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-addon-sorted)
+<!-- links:end -->
+
 Meine Kopie des World-of-Warcraft-Addons **Sorted** von Daft Vader. Das Addon ersetzt die Standard-Taschen durch eine zusammengefasste Ansicht mit Kategorien, Suche und Filtern.
 
 Ich habe es hier liegen, weil ich einen Lua-Fehler beheben musste, den ich beim Spielen bekommen habe. Der Code stammt bis auf diesen Fix nicht von mir.
